@@ -1,6 +1,8 @@
 import Link from "next/link";
 import ParallaxHero from "@/components/ParallaxHero";
 import Image from "next/image";
+import Galeria from "@/components/filePage";
+import Contacto from "@/components/ContactoPage";
 
 export default function Home() {
 
@@ -11,7 +13,7 @@ export default function Home() {
       {/* HERO */}
       <ParallaxHero />
 
-      <section className="min-h-screen flex items-center justify-center px-6 bg-gradient-to-b from-amber-50 to-white">
+      <section id="produtos" className="min-h-screen flex items-center justify-center px-6 bg-gradient-to-b from-amber-50 to-white">
 
         <div className="max-w-3xl text-center">
 
@@ -37,7 +39,7 @@ export default function Home() {
 
             <Link
 
-              href="/productos"
+              href="#productos"
 
               className="bg-amber-600 text-white px-6 py-3 rounded-full hover:bg-amber-700 transition"
 
@@ -49,7 +51,7 @@ export default function Home() {
 
             <Link
 
-              href="/carrito"
+              href="#contacto"
 
               className="border border-amber-600 text-amber-700 px-6 py-3 rounded-full hover:bg-amber-50 transition"
 
@@ -137,7 +139,7 @@ export default function Home() {
 
       {/* FEATURES */}
 
-      <section className="grid md:grid-cols-3 gap-12 px-10 py-24 bg-gray-50 text-center">
+      <section className="grid md:grid-cols-2 gap-12 px-10 py-24 bg-gray-50 text-center">
 
         <div>
 
@@ -162,24 +164,12 @@ export default function Home() {
           </p>
 
         </div>
-
-        <div>
-
-          <h3 className="text-xl font-semibold">🚚 Directo á casa</h3>
-
-          <p className="mt-3 text-gray-600">
-
-            Envíos rápidos dende o produtor.
-
-          </p>
-
-        </div>
-
+      
       </section>
 
       {/* HISTORIA */}
 
-      <section className="py-32 px-6 max-w-5xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+      <section className="py-32 px-6 max-w-5xl mx-auto grid md:grid-cols-2 gap-12 items-center" id="historia">
 
         <div className="overflow-hidden rounded-2xl shadow-2xl">
 
@@ -240,8 +230,18 @@ Hoxe, despois de máis de quince anos de dedicación, O Colmear de Fabio conta c
 
       </section>
 
-      {/* CTA FINAL */}
+      {/* GALERIA */}
+      <section id="galeria">
+        <Galeria />
+      </section>
 
+      {/* CONTACTO */}
+      <section id="contacto">
+        <Contacto />
+      </section>
+
+      {/* CTA FINAL */}
+      {/*
       <section className="py-32 text-center bg-amber-50">
 
         <h2 className="text-4xl font-bold">
@@ -269,7 +269,7 @@ Hoxe, despois de máis de quince anos de dedicación, O Colmear de Fabio conta c
         </Link>
 
       </section>
-
+      */}
     </main>
 
   );

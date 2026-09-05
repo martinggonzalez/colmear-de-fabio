@@ -78,22 +78,74 @@ export default function ParallaxHero() {
 
       <div className="relative z-10 flex flex-col items-center justify-center h-full text-center px-6">
 
-<h1 className="text-white text-5xl md:text-7xl font-bold">
+      <Image
 
-  O Colmear de Fabio 🍯
+src="/images/ocolmear.png"
 
-</h1>
+alt="O Colmear de Fabio"
+
+width={450}
+
+height={450}
+
+priority
+
+className="drop-shadow-2xl"
+
+/>
 
 <p className="mt-6 text-white/90 text-lg md:text-2xl max-w-2xl">
 
-  Mel artesanal galega. Producida con respecto polas abellas e pola natureza.
+  Mel artesanal galega
 
 </p>
+
+
 
 </div>
 
       </div>
+      <button
 
+onClick={() => {
+
+  document.getElementById("contenido")?.scrollIntoView({ behavior: "smooth" });
+
+}}
+
+className="absolute bottom-10 left-1/2 -translate-x-1/2 text-white flex flex-col items-center gap-2 animate-bounce"
+
+>
+
+<span className="text-sm tracking-widest">Desliza</span>
+
+<svg
+
+  className="w-6 h-6"
+
+  fill="none"
+
+  stroke="currentColor"
+
+  viewBox="0 0 24 24"
+
+>
+
+  <path
+
+    strokeLinecap="round"
+
+    strokeLinejoin="round"
+
+    strokeWidth={2}
+
+    d="M19 9l-7 7-7-7"
+
+  />
+
+</svg>
+
+</button>
     </div>
 
   );
