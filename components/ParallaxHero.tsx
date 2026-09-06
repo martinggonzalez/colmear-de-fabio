@@ -80,7 +80,7 @@ export default function ParallaxHero() {
 
       <Image
 
-src="/images/ocolmear.png"
+src="/images/OColmearDeFabio.png"
 
 alt="O Colmear de Fabio"
 
@@ -90,7 +90,7 @@ height={450}
 
 priority
 
-className="drop-shadow-2xl"
+className="drop-shadow-2xl -translate-y-16"
 
 />
 
