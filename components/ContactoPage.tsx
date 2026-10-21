@@ -1,16 +1,19 @@
 "use client";
 
-import { FormEvent } from "react";
+import { FormEvent, useState } from "react";
 
 export default function Contacto() {
   const telefono = "687205965";
+  const precioPorBote = 10;
+
+  const [numeroBotes, setNumeroBotes] = useState(1);
+
+  const precioTotal = numeroBotes * precioPorBote;
 
   const abrirWhatsApp = (texto: string) => {
     const textoCodificado = encodeURIComponent(texto);
-
     const url = `https://wa.me/34687205965?text=${textoCodificado}`;
 
-    // Abrimos WhatsApp en una nueva pestaña
     window.open(url, "_blank", "noopener,noreferrer");
   };
 
@@ -31,10 +34,28 @@ export default function Contacto() {
       form.elements.namedItem("mensaje") as HTMLTextAreaElement
     ).value.trim();
 
+    // Validar o número de botes
+    if (
+      !Number.isInteger(numeroBotes) ||
+      numeroBotes < 1 ||
+      numeroBotes > 20
+    ) {
+      alert("O número de botes debe estar entre 1 e 20.");
+      return;
+    }
+
+    // Construír a mensaxe para WhatsApp
     const texto = `Ola, son ${nombre}.
 
-Email: ${email}
+${email ? `Email: ${email}` : "Non indiquei correo electrónico."}
 
+Número de botes: ${numeroBotes}
+
+Prezo por bote: ${precioPorBote} €
+
+TOTAL A PAGAR: ${precioTotal.toFixed(2).replace(".", ",")} €
+
+Mensaxe:
 ${mensaje}`;
 
     abrirWhatsApp(texto);
@@ -43,7 +64,7 @@ ${mensaje}`;
   return (
     <main className="bg-white text-gray-900">
 
-      {/* CABECERA */}
+      {/* CABECEIRA */}
       <section className="bg-gradient-to-b from-amber-50 to-white py-8 px-6 text-center">
 
         <p className="uppercase tracking-widest text-sm text-amber-700">
@@ -171,7 +192,7 @@ ${mensaje}`;
               className="mt-8 space-y-5"
             >
 
-              {/* NOMBRE */}
+              {/* NOME */}
               <div>
 
                 <label
@@ -192,28 +213,102 @@ ${mensaje}`;
 
               </div>
 
-              {/* EMAIL */}
+              {/* EMAIL OPCIONAL */}
               <div>
 
                 <label
                   htmlFor="email"
                   className="block text-sm font-medium mb-2"
                 >
-                  Email
+                  Email <span className="text-gray-400">(opcional)</span>
                 </label>
 
                 <input
                   id="email"
                   name="email"
                   type="email"
-                  required
-                  placeholder="O teu email"
+                  placeholder="O teu email (se queres)"
                   className="w-full rounded-xl border border-gray-200 bg-white px-4 py-3 outline-none focus:ring-2 focus:ring-amber-500"
                 />
 
               </div>
 
-              {/* MENSAJE */}
+              {/* NÚMERO DE BOTES */}
+              <div>
+
+                <label
+                  htmlFor="numeroBotes"
+                  className="block text-sm font-medium mb-2"
+                >
+                  Número de botes
+                </label>
+
+                <input
+                  id="numeroBotes"
+                  name="numeroBotes"
+                  type="number"
+                  min={1}
+                  max={20}
+                  step={1}
+                  value={numeroBotes}
+                  required
+                  onChange={(e) => {
+                    const valor = e.target.value;
+
+                    if (valor === "") {
+                      setNumeroBotes(0);
+                      return;
+                    }
+
+                    const cantidad = Number(valor);
+
+                    if (Number.isInteger(cantidad)) {
+                      setNumeroBotes(
+                        Math.min(20, Math.max(0, cantidad))
+                      );
+                    }
+                  }}
+                  onBlur={() => {
+                    setNumeroBotes((cantidad) =>
+                      Math.min(20, Math.max(1, cantidad))
+                    );
+                  }}
+                  className="w-full rounded-xl border border-gray-200 bg-white px-4 py-3 outline-none focus:ring-2 focus:ring-amber-500"
+                />
+
+                <p className="mt-2 text-sm text-gray-500">
+                  Cada bote custa {precioPorBote} €. Podes solicitar entre 1 e 20 botes.
+                </p>
+
+              </div>
+
+              {/* TOTAL A PAGAR */}
+              <div>
+
+                <label
+                  htmlFor="precioTotal"
+                  className="block text-sm font-medium mb-2"
+                >
+                  Total a pagar
+                </label>
+
+                <input
+                  id="precioTotal"
+                  name="precioTotal"
+                  type="text"
+                  value={`${precioTotal.toFixed(2).replace(".", ",")} €`}
+                  readOnly
+                  aria-live="polite"
+                  className="w-full rounded-xl border border-amber-200 bg-amber-50 px-4 py-3 font-bold text-xl text-amber-800 outline-none cursor-not-allowed"
+                />
+
+                <p className="mt-2 text-sm text-gray-500">
+                  O importe actualízase automaticamente segundo a cantidade seleccionada.
+                </p>
+
+              </div>
+
+              {/* MENSAXE */}
               <div>
 
                 <label

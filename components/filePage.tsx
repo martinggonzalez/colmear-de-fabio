@@ -42,22 +42,6 @@ const images = [
 
   },
 
-  {
-
-    src: "/images/IMG_3242.png",
-
-    alt: "Mel de O Colmear de Fabio",
-
-  },
-
-  {
-
-    src: "/images/IMG_3243.png",
-
-    alt: "Mel de O Colmear de Fabio",
-
-  },
-
 ];
 
 export default function Galeria() {

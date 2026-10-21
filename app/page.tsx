@@ -3,6 +3,7 @@ import ParallaxHero from "@/components/ParallaxHero";
 import Image from "next/image";
 import Galeria from "@/components/filePage";
 import Contacto from "@/components/ContactoPage";
+import Footer from "@/components/FooterPage";
 
 export default function Home() {
 
@@ -36,7 +37,7 @@ export default function Home() {
           </p>
 
           <div className="mt-10 flex gap-4 justify-center">
-
+            {/* 
             <Link
 
               href="#productos"
@@ -48,16 +49,17 @@ export default function Home() {
               Ver produtos
 
             </Link>
+            */}
 
             <Link
 
               href="#contacto"
 
-              className="border border-amber-600 text-amber-700 px-6 py-3 rounded-full hover:bg-amber-50 transition"
+              className="bg-amber-600 text-white px-6 py-3 rounded-full hover:bg-amber-700 transition"
 
             >
 
-              Mercar agora
+              Mercar agora 10 €
 
             </Link>
 
@@ -67,77 +69,86 @@ export default function Home() {
 
 <div className="mt-16 flex justify-center items-end gap-6">
 
-{/* Tarro pequeño */}
-<div className="relative hover:-translate-y-2 transition duration-300">
 
-  <Image
 
-    src="/images/IMG_3235.png"
+<div className="flex flex-col items-center gap-8 sm:flex-row sm:justify-center">
+    {/* Tarro izquierdo */}
+    <div className="relative hover:-translate-y-2 transition duration-300">
 
-    alt="Tarro pequeno de mel"
+      <Image
 
-    width={230}
+        src="/images/IMG_3235.png"
 
-    height={290}
+        alt="Tarro pequeno de mel"
 
-    className="drop-shadow-2xl"
+        width={230}
 
-  />
+        height={290}
 
-  <p className="mt-3 text-sm font-medium text-gray-600">
+        className="drop-shadow-2xl"
 
-  </p>
+        style={{backgroundColor: "transparent" }}
 
-</div>
+      />
 
-{/* Tarro grande */}
+      <p className="mt-3 text-sm font-medium text-gray-600">
+      1kg / 10€
+      </p>
 
-<div className="relative hover:-translate-y-2 transition duration-300">
+    </div>
 
-  <Image
+    {/* Tarro centro */}
+    <div className="relative hover:-translate-y-2 transition duration-300">
 
-    src="/images/IMG_3236.png"
+      <Image
 
-    alt="Tarro grande de mel"
+        src="/images/IMG_3236.png"
 
-    width={230}
+        alt="Tarro grande de mel"
 
-    height={290}
+        width={230}
 
-    className="drop-shadow-2xl"
+        height={290}
 
-  />
+        className="drop-shadow-2xl"
 
-  <p className="mt-3 text-sm font-medium text-gray-600">
+        style={{backgroundColor: "transparent" }}
 
-    1 kg
+      />
 
-  </p>
+      <p className="mt-3 text-sm font-medium text-gray-600">
 
-</div>
+      1kg / 10€
 
-<div className="relative hover:-translate-y-2 transition duration-300">
+      </p>
 
-  <Image
+    </div>
+    {/* Tarro centro */}
+    <div className="relative hover:-translate-y-2 transition duration-300">
 
-    src="/images/IMG_3237.png"
+      <Image
 
-    alt="Tarro grande de mel"
+        src="/images/IMG_3237.png"
 
-    width={210}
+        alt="Tarro grande de mel"
 
-    height={270}
+        width={210}
 
-    className="drop-shadow-2xl"
+        height={270}
 
-  />
+        className="drop-shadow-2xl"
 
-  <p className="mt-3 text-sm font-medium text-gray-600">
+        style={{backgroundColor: "transparent" }}
 
-  </p>
 
-</div>
+      />
 
+      <p className="mt-3 text-sm font-medium text-gray-600">
+      1kg / 10€
+      </p>
+
+    </div>
+    </div>
 </div>
 
         </div>
@@ -145,7 +156,7 @@ export default function Home() {
       </section>
 
       {/* FRASE */}
-
+      {/*
       <section className="py-12 px-1 text-center max-w-4xl mx-auto">
 
         <h2 className="text-3xl md:text-4xl font-semibold leading-relaxed">
@@ -155,6 +166,7 @@ export default function Home() {
         </h2>
 
       </section>
+      */}
 
       {/* FEATURES */}
       {/*
@@ -207,7 +219,7 @@ export default function Home() {
 
 >
 
-  <source src="/videos/IMG_0705.MOV" type="video/MOV" />
+  <source src="/videos/videoColmea780.mp4" type="video/mp4" />
 
   O teu navegador non soporta vídeos HTML5.
 
@@ -233,7 +245,7 @@ Lonxe de renderse, decidiu aprender, mellorar e volver intentalo. Con paciencia,
 Hoxe, despois de máis de quince anos de dedicación, O Colmear de Fabio conta con preto de medio cento de colmeas creadas e coidadas por el mesmo. Cada tarro de mel é o reflexo desa historia: esforzo, aprendizaxe e amor por un oficio transmitido de xeración en xeración.
 
           </p>
-
+{/*
           <Link
 
             href="/productos"
@@ -245,7 +257,7 @@ Hoxe, despois de máis de quince anos de dedicación, O Colmear de Fabio conta c
             Ver catálogo →
 
           </Link>
-
+ */}
         </div>
 
       </section>
@@ -258,6 +270,11 @@ Hoxe, despois de máis de quince anos de dedicación, O Colmear de Fabio conta c
       {/* CONTACTO */}
       <section id="contacto">
         <Contacto />
+      </section>
+
+      {/* CONTACTO */}
+      <section id="footer">
+        <Footer />
       </section>
 
       {/* CTA FINAL */}
