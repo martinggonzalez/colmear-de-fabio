@@ -44,7 +44,7 @@ ${mensaje}`;
     <main className="bg-white text-gray-900">
 
       {/* CABECERA */}
-      <section className="bg-gradient-to-b from-amber-50 to-white py-24 px-6 text-center">
+      <section className="bg-gradient-to-b from-amber-50 to-white py-8 px-6 text-center">
 
         <p className="uppercase tracking-widest text-sm text-amber-700">
           O Colmear de Fabio
@@ -62,7 +62,7 @@ ${mensaje}`;
       </section>
 
       {/* CONTACTO */}
-      <section className="py-24 px-6">
+      <section className="py-2 px-6">
 
         <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-16">
 
@@ -237,7 +237,7 @@ ${mensaje}`;
               {/* BOTÓN */}
               <button
                 type="submit"
-                className="w-full bg-green-600 text-white px-6 py-3 rounded-full font-medium hover:bg-green-700 transition flex items-center justify-center gap-2"
+                className="w-full bg-green-700 text-white px-6 py-3 rounded-full font-medium hover:bg-green-800 transition flex items-center justify-center gap-2"
               >
                 <span className="text-lg">💬</span>
                 Enviar por WhatsApp
@@ -278,7 +278,7 @@ ${mensaje}`;
                 "Ola! Gustaríame obter máis información sobre a vosa mel artesanal."
               )
             }
-            className="inline-block bg-green-600 text-white px-8 py-3 rounded-full hover:bg-green-700 transition"
+            className="inline-block bg-green-700 text-white px-8 py-3 rounded-full hover:bg-green-800 transition"
           >
             💬 WhatsApp
           </button>

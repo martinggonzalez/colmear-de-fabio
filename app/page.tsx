@@ -68,26 +68,23 @@ export default function Home() {
 <div className="mt-16 flex justify-center items-end gap-6">
 
 {/* Tarro pequeño */}
-
 <div className="relative hover:-translate-y-2 transition duration-300">
 
   <Image
 
-    src="/images/image.png"
+    src="/images/IMG_3235.png"
 
     alt="Tarro pequeno de mel"
 
-    width={140}
+    width={230}
 
-    height={180}
+    height={290}
 
     className="drop-shadow-2xl"
 
   />
 
   <p className="mt-3 text-sm font-medium text-gray-600">
-
-    500 g
 
   </p>
 
@@ -99,13 +96,13 @@ export default function Home() {
 
   <Image
 
-    src="/images/image.png"
+    src="/images/IMG_3236.png"
 
     alt="Tarro grande de mel"
 
-    width={180}
+    width={230}
 
-    height={240}
+    height={290}
 
     className="drop-shadow-2xl"
 
@@ -119,6 +116,28 @@ export default function Home() {
 
 </div>
 
+<div className="relative hover:-translate-y-2 transition duration-300">
+
+  <Image
+
+    src="/images/IMG_3237.png"
+
+    alt="Tarro grande de mel"
+
+    width={210}
+
+    height={270}
+
+    className="drop-shadow-2xl"
+
+  />
+
+  <p className="mt-3 text-sm font-medium text-gray-600">
+
+  </p>
+
+</div>
+
 </div>
 
         </div>
@@ -127,7 +146,7 @@ export default function Home() {
 
       {/* FRASE */}
 
-      <section className="py-32 px-6 text-center max-w-4xl mx-auto">
+      <section className="py-12 px-1 text-center max-w-4xl mx-auto">
 
         <h2 className="text-3xl md:text-4xl font-semibold leading-relaxed">
 
@@ -138,7 +157,7 @@ export default function Home() {
       </section>
 
       {/* FEATURES */}
-
+      {/*
       <section className="grid md:grid-cols-2 gap-12 px-10 py-24 bg-gray-50 text-center">
 
         <div>
@@ -166,7 +185,8 @@ export default function Home() {
         </div>
       
       </section>
-
+      }
+      
       {/* HISTORIA */}
 
       <section className="py-32 px-6 max-w-5xl mx-auto grid md:grid-cols-2 gap-12 items-center" id="historia">
@@ -187,7 +207,7 @@ export default function Home() {
 
 >
 
-  <source src="/videos/IMG_0705.mov" type="video/mp4" />
+  <source src="/videos/IMG_0705.MOV" type="video/MOV" />
 
   O teu navegador non soporta vídeos HTML5.
 

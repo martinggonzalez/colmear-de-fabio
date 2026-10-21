@@ -34,13 +34,37 @@ const images = [
 
   },
 
+  {
+
+    src: "/images/IMG_3231.png",
+
+    alt: "Mel de O Colmear de Fabio",
+
+  },
+
+  {
+
+    src: "/images/IMG_3242.png",
+
+    alt: "Mel de O Colmear de Fabio",
+
+  },
+
+  {
+
+    src: "/images/IMG_3243.png",
+
+    alt: "Mel de O Colmear de Fabio",
+
+  },
+
 ];
 
 export default function Galeria() {
 
   return (
 
-    <main className="min-h-screen bg-stone-50 pt-32 pb-24 px-6">
+    <main className="min-h-screen bg-stone-50 pt-8 pb-24 px-6">
 
       <section className="max-w-7xl mx-auto">
 
@@ -76,7 +100,7 @@ export default function Galeria() {
 
               key={image.src}
 
-              className="relative aspect-[4/5] overflow-hidden rounded-2xl bg-amber-100"
+              className="relative aspect-[4/5] overflow-hidden rounded-2xl bg-white"
 
             >
 

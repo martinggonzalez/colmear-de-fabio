@@ -90,7 +90,7 @@ height={450}
 
 priority
 
-className="drop-shadow-2xl -translate-y-16"
+className="drop-shadow-2xl -translate-y-2"
 
 />
 
