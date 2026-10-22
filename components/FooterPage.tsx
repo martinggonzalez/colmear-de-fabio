@@ -14,7 +14,7 @@ export default function Footer() {
           <div className="relative w-full max-w-3xl">
             <Image
               src="/images/EtiquetaBote.png"
-              alt="Etiqueta de O Colmear de Fabio, miel pura multifloral"
+              alt="Etiqueta de O Colmear de Fabio, mel pura multifloral"
               width={929}
               height={405}
               className="h-auto w-full object-contain"
@@ -58,22 +58,22 @@ export default function Footer() {
           {/* Producto */}
           <div>
             <h3 className="mb-4 text-sm font-bold uppercase tracking-[0.18em] text-amber-700">
-              Nuestra miel
+              O noso mel
             </h3>
 
             <p className="mb-3 text-lg font-semibold">
-              Miel multifloral
+              Mel multifloral
             </p>
 
             <p className="text-sm leading-7 text-stone-600">
-              Miel pura y natural
+              Mel pura e natural
               <br />
               Peso neto: 1 kg
             </p>
 
             <div className="mt-4 inline-flex items-center rounded-full border border-amber-700/20 bg-amber-50 px-4 py-2">
               <span className="text-sm font-medium">
-                De nuestras colmenas a tu hogar
+                Das nosas colmeas ao teu fogar
               </span>
             </div>
           </div>
@@ -81,7 +81,7 @@ export default function Footer() {
           {/* Conservación */}
           <div>
             <h3 className="mb-4 text-sm font-bold uppercase tracking-[0.18em] text-amber-700">
-              Información del producto
+              Información do producto
             </h3>
 
             <p className="text-sm leading-7 text-stone-600">
@@ -89,7 +89,7 @@ export default function Footer() {
                 Consumo preferente:
               </span>
               <br />
-              Diciembre de 2027
+              Decembro de 2027
             </p>
 
             <p className="mt-3 text-sm leading-7 text-stone-600">
@@ -111,7 +111,7 @@ export default function Footer() {
               O COLMEAR DE FABIO
             </p>
             <p className="mt-1 text-xs italic text-stone-500">
-              Miel pura, multifloral e natural.
+              Mel pura, multifloral e natural.
             </p>
           </div>
 

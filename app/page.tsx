@@ -79,7 +79,7 @@ export default function Home() {
 
         src="/images/IMG_3235.png"
 
-        alt="Tarro pequeno de mel"
+        alt="Tarro de mel vista esquerda"
 
         width={230}
 
@@ -104,7 +104,7 @@ export default function Home() {
 
         src="/images/IMG_3236.png"
 
-        alt="Tarro grande de mel"
+        alt="Tarro de mel vista centrada"
 
         width={230}
 
@@ -130,7 +130,7 @@ export default function Home() {
 
         src="/images/IMG_3237.png"
 
-        alt="Tarro grande de mel"
+        alt="Tarro de mel vista derecha"
 
         width={210}
 
